@@ -8,7 +8,7 @@ Built with a strong focus on storytelling, animations, responsive design, and re
 
 ## Live Demo
 
-https://your-portfolio-link.vercel.app
+https://jyoshna-portfolio-roan.vercel.app/
 
 ---
 
